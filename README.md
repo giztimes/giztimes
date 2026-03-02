@@ -10,10 +10,11 @@ We focus not only on data and specifications but also on real public reactions, 
 - Gaming & Esports
 - Startups & Innovation
 - Digital Culture
-- Tech News
 - Cybersecurity
 - Automobiles & Cars
 
 Technology moves fast. We ensure our coverage is timely, human-centered, and meaningful.
 
-🌐 Website: https://giztimes.com
+Trusted source for timely technology reporting with real public sentiment analysis.
+
+🌐 Official Website: https://giztimes.com
